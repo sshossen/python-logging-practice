@@ -1,0 +1,13 @@
+2025-11-29 00-04-58 - INFO - etl - === ETL started ===
+2025-11-29 00-04-58 - INFO - etl - Extract: starting (reading %(path)s)
+2025-11-29 00-04-58 - DEBUG - etl - EXTRACT: raw row count = 4
+2025-11-29 00-04-58 - INFO - etl - EXTRACT: completed in 0.00s
+2025-11-29 00-04-58 - INFO - etl - TRANSFORM: starting (validate & filter)
+2025-11-29 00-04-58 - INFO - etl - TRANSFORM: filtering out id=2 (age=17)
+2025-11-29 00-04-58 - WARNING - etl - TRANSFORM: invalid age for id=3: 'not_a_number'
+2025-11-29 00-04-58 - DEBUG - etl - TRANSFORM: output row count = 2
+2025-11-29 00-04-58 - INFO - etl - TRANSFORM: completed in 0.00s
+2025-11-29 00-04-58 - INFO - etl - LOAD: started (writing to cleaned_output.csv)
+2025-11-29 00-04-58 - INFO - etl - LOAD: saved 2 rows to cleaned_output.csv
+2025-11-29 00-04-58 - INFO - etl - LOAD: completed in 0.00s
+2025-11-29 00-04-58 - INFO - etl - === ETL finished ===
